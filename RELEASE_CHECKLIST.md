@@ -17,4 +17,5 @@ Use this checklist before creating the `v0.1.0` tag. Do not create the tag until
 - [x] README commands are verified from the repository root.
 - [x] No secrets or real credentials are tracked.
 - [x] Git working tree is reviewed.
+- [x] MIT License added.
 - [ ] `v0.1.0` tag is ready.

@@ -183,6 +183,10 @@ Authority + Freshness + Claim Support + Relevance + Consistency
 
 Critical policy failures override the numeric score. For example, a critical supplier-bank-account change still blocks when human approval is missing or a verified database conflicts with the proposed account.
 
+## License
+
+EvidenceSentry is available under the MIT License. See [LICENSE](LICENSE) for details.
+
 ## Roadmap
 
 The items below are planned future behavior, not part of the verified V0.1 release surface:
