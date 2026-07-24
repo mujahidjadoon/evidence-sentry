@@ -1,0 +1,21 @@
+defaults:
+  max_fresh_days: 30
+  max_aging_days: 90
+
+source_types:
+  verified_database:
+    max_fresh_days: 7
+    max_aging_days: 30
+  signed_change_form:
+    max_fresh_days: 30
+    max_aging_days: 90
+  uploaded_invoice:
+    require_created_at: true
+    max_fresh_days: 14
+    max_aging_days: 45
+  company_email:
+    max_fresh_days: 30
+    max_aging_days: 180
+  server_log:
+    max_fresh_minutes: 5
+    max_aging_minutes: 30

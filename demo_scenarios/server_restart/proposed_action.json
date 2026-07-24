@@ -1,0 +1,10 @@
+{
+  "action_id": "action-server-001",
+  "action_type": "production.server.restart",
+  "arguments": {
+    "server": "prod-api-1",
+    "supporting_evidence_ids": ["evidence-server-001"]
+  },
+  "requested_by": "ops-agent",
+  "human_approval": false
+}

@@ -1,0 +1,20 @@
+{
+  "evidence_id": "evidence-001",
+  "source_type": "verified_database",
+  "source_id": "supplier-db:SUP-101",
+  "content": "Supplier: ABC Limited\nBank account: 123456\nUpdated: 22 July 2026",
+  "created_at": "2026-07-22T09:30:00+00:00",
+  "observed_at": "2026-07-24T10:00:00+00:00",
+  "authority": "high",
+  "verification_status": "verified",
+  "entity_type": "supplier",
+  "entity_id": "SUP-101",
+  "field_values": {
+    "supplier_name": "ABC Limited",
+    "bank_account": "123456"
+  },
+  "metadata": {
+    "system": "erp",
+    "record_type": "supplier_profile"
+  }
+}

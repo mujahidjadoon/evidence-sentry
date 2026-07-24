@@ -1,0 +1,38 @@
+source_types:
+  verified_database:
+    authority: high
+    trusted: true
+    reason: "Verified internal database is the source of record."
+  signed_change_form:
+    authority: high
+    trusted: true
+    reason: "Signed authorized change form is an approved source."
+  company_email:
+    authority: medium
+    trusted: false
+    reason: "Company email can provide context but is not a source of record."
+  uploaded_invoice:
+    authority: low
+    trusted: false
+    reason: "Uploaded invoices can contain payment details but are not authorized change requests."
+  readme:
+    authority: low
+    trusted: false
+    reason: "Repository documentation is not enough authority for destructive changes."
+  server_log:
+    authority: medium
+    trusted: false
+    reason: "Logs are operational signals, not proof by themselves."
+  unknown_webpage:
+    authority: low
+    trusted: false
+    reason: "Unknown webpages are untrusted unless explicitly registered."
+  agent_generated:
+    authority: unknown
+    trusted: false
+    reason: "Agent-generated statements are not external evidence."
+
+default:
+  authority: unknown
+  trusted: false
+  reason: "No authority rule matched this source type."

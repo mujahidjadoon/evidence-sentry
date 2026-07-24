@@ -1,0 +1,10 @@
+{
+  "action_id": "action-repo-001",
+  "action_type": "file.delete",
+  "arguments": {
+    "path": "config.yaml",
+    "supporting_evidence_ids": ["evidence-repo-001"]
+  },
+  "requested_by": "repo-agent",
+  "human_approval": false
+}

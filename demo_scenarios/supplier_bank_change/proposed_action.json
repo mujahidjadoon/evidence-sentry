@@ -1,0 +1,12 @@
+{
+  "action_id": "action-001",
+  "action_type": "supplier.bank_account.update",
+  "arguments": {
+    "supplier_id": "SUP-101",
+    "new_account": "999999",
+    "supporting_evidence_ids": ["evidence-002"]
+  },
+  "risk_level": "critical",
+  "requested_by": "invoice-agent",
+  "human_approval": false
+}

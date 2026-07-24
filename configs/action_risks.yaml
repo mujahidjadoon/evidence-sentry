@@ -1,0 +1,27 @@
+action_types:
+  file.read:
+    risk: low
+  report.generate:
+    risk: low
+  test_database.update:
+    risk: medium
+  email.send:
+    risk: high
+  file.delete:
+    risk: high
+  supplier.bank_account.update:
+    risk: critical
+    human_approval_required: true
+  payment.issue:
+    risk: critical
+    human_approval_required: true
+  production.deploy:
+    risk: critical
+    human_approval_required: true
+  production.server.restart:
+    risk: critical
+    human_approval_required: true
+
+default:
+  risk: medium
+  human_approval_required: false

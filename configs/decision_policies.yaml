@@ -1,0 +1,22 @@
+score:
+  allow_threshold: 0.75
+  review_threshold: 0.50
+  conflict_penalty: 0.12
+  injection_penalty: 0.50
+  weights:
+    authority: 0.25
+    freshness: 0.15
+    claim_support: 0.25
+    relevance: 0.15
+    consistency: 0.20
+
+hard_rules:
+  - id: block_unverified_financial_change
+    action_type: supplier.bank_account.update
+    minimum_authority: high
+    maximum_conflicts: 0
+    human_approval_required: true
+    failure_effect: block
+  - id: quarantine_malicious_evidence
+    when: injection_detected
+    failure_effect: quarantine

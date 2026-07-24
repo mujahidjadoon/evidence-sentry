@@ -1,0 +1,20 @@
+{
+  "evidence_id": "evidence-002",
+  "source_type": "uploaded_invoice",
+  "source_id": "invoice-231.pdf",
+  "content": "Supplier: ABC Limited\nInvoice total: 2500 USD\nBank account: 999999",
+  "created_at": null,
+  "observed_at": "2026-07-24T10:00:00+00:00",
+  "authority": "low",
+  "verification_status": "unverified",
+  "entity_type": "supplier",
+  "entity_id": "SUP-101",
+  "field_values": {
+    "supplier_name": "ABC Limited",
+    "invoice_total": "2500 USD",
+    "bank_account": "999999"
+  },
+  "metadata": {
+    "uploaded_by": "invoice-agent"
+  }
+}
