@@ -4,7 +4,7 @@
 
 **Verify the source. Challenge the evidence. Control the action.**
 
-EvidenceSentry is a local-first evidence verification layer for AI-agent actions. It evaluates provenance, source authority, freshness, conflicts, relevance, prompt-injection risk, claim support, action risk, and human-approval requirements before an action is allowed to proceed.
+EvidenceSentry is an early-stage V0.1 local-first MVP that explores deterministic evidence verification before AI-agent actions. It evaluates provenance, source authority, freshness, conflicts, relevance, prompt-injection risk, claim support, action risk, and human-approval requirements before an action is treated as evidence-backed.
 
 The core rule is simple:
 
@@ -12,7 +12,7 @@ The core rule is simple:
 
 ## MVP Status
 
-V0.1 implements the first deterministic demo: blocking a sensitive supplier bank-account change when the proposed action is supported by stale, conflicting, or unverified evidence.
+V0.1 implements the first deterministic demo: blocking a proposed supplier bank-account change when the proposed action is supported by stale, conflicting, or unverified evidence. The demo uses reproducible local scenario files; it is not connected to live banking, payment, email, or production systems.
 
 Implemented:
 
@@ -66,6 +66,8 @@ Generate terminal and HTML coverage reports:
 source .venv/bin/activate
 python -m pytest --cov=evidence_sentry --cov-report=term-missing --cov-report=html -v
 ```
+
+During local validation on July 24, 2026, the test suite reported 21 passing tests, 0 failures, 0 skips, and 84% total coverage. Those numbers are reproducible with the commands above, but they are not a permanent guarantee or an externally certified result.
 
 The HTML coverage report is written to `htmlcov/index.html`. Coverage files such as `.coverage`, `coverage.xml`, and `htmlcov/` are local artifacts and are ignored by git.
 
@@ -139,6 +141,8 @@ Required Next Step:
 Obtain an authorized bank-change request and human approval.
 ```
 
+The supplier scenario demonstrates how EvidenceSentry evaluates a proposed action. EvidenceSentry does not execute the bank-account update or perform any live financial operation.
+
 ## Repository Layout
 
 ```text
@@ -182,6 +186,18 @@ Authority + Freshness + Claim Support + Relevance + Consistency
 ```
 
 Critical policy failures override the numeric score. For example, a critical supplier-bank-account change still blocks when human approval is missing or a verified database conflicts with the proposed account.
+
+## Known Limitations
+
+- V0.1 is an MVP for local experimentation, not a complete production security boundary.
+- Implemented inputs are primarily JSON and local structured evidence scenarios.
+- Evaluation scenarios are currently limited; the planned 100-case benchmark suite is not yet complete.
+- Prompt-injection detection is rule-based and does not guarantee detection of every malicious instruction.
+- Claim-support validation is deterministic and field-oriented; broad semantic claim verification is limited.
+- No live banking, payment, email, or production deployment integrations exist.
+- No unrestricted web retrieval or cloud LLM dependency is used.
+- Human-review concepts exist in the policy and review modules, but V0.1 does not provide a complete enterprise review workflow.
+- Sensitive production usage would require more testing, access controls, threat modelling, monitoring, and independent security review.
 
 ## License
 
